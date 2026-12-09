@@ -1,0 +1,138 @@
+@14000
+Not enough gold.
+
+@14001
+Not enough food.
+
+@14002
+No city can enlist troops.
+
+@14003
+No city can conscript troops.
+
+@14004
+Already done this month.
+
+@14005
+The troops exceed the population,\nso this cannot be done.
+
+@14006
+In which city will you conscript?
+
+@14007
+Which officer will conscript? (Spirit needed: 30)
+
+@14008
+How many will you conscript?
+
+@14009
+There are no troops to reorganize.
+
+@14010
+Is that all right?
+
+@14011
+In which city will you enlist troops?
+
+@14012
+Which officer will enlist troops? (Spirit needed: 30)
+
+@14013
+How much gold will you spend?
+
+@14014
+%u soldiers gathered.
+
+@14015
+No soldiers gathered.
+
+@14016
+No city can train troops.
+
+@14017
+In which city will you drill?
+
+@14018
+Which officer will drill? (Spirit needed: 30)
+
+@14019
+The troops' Training has risen.
+
+@14020
+The troops' Training is now\s
+
+@14020.1
+.
+
+@14021
+No city can be plundered.
+
+@14022
+Which city will you plunder?
+
+@14023
+Which officer will plunder? (Spirit needed: 40)
+
+@14024
+Cannot plunder.
+
+@14025
+We stripped the people bare, and here's the haul. Let's live in luxury.
+
+@14025.1
+Look! Rice, gold, and beautiful women. I can't stop laughing.
+
+@14025.2
+Look{C19} at all these goods. A banquet tonight, perhaps...
+
+@14025.3
+The people were stingy, so we killed them and took it all. They should have just handed it over...
+
+@14025.4
+With this much, tonight should be great fun{C23}.
+
+@14026
+{C65}, how delightful! All the gold, food and everything in this land is mine.
+
+@14027
+Excels at taking castles with its mobility and at circling behind the enemy to attack. Developing Heavy Cavalry strengthens its attack and defense.
+
+@14028
+When attacked, soldiers are more likely to be wounded than killed. Developing the Repeating Crossbow further strengthens its archery attack and extends its range.
+
+@14029
+A formation balanced in attack and defense. When hit, soldiers are more likely than in other formations to be wounded rather than killed, reducing losses.
+
+@14030
+The only formation that can make a Joint Attack. Surrounding an enemy unit with allied units and attacking all at once is effective. Essential when attacking with many units.
+
+@14031
+An attack-minded formation that cuts deep into the enemy lines to split them. It can Charge and deal heavy damage in one blow. However, it is weak against arrows.
+
+@14032
+High attack, and more likely than other formations to deal heavy damage to enemy units, so it can do better than expected. The effect rises with the officer's Valor.
+
+@14033
+A formation that can Charge. Attacks from mountains and forests deal heavy damage to the enemy. The Chariot shores up its weak defense for even greater results.
+
+@14034
+A formation suited to defending in mountains. Attacks from the side do not hurt it, so it is effective when holding with impassable terrain at its back. Lacks mobility.
+
+@14035
+Boasts the greatest mobility in mountains and forests. Suited to units that seize castles on mountain battlefields. Developing Sleeved Armor strengthens its defense and archery defense.
+
+@14036
+The formation best suited to defense. It is at no disadvantage from any direction. Developing the Catapult greatly strengthens its archery attack. Ideal for defending castles.
+
+@14037
+Deals the most damage with arrows and has a long range. Weak in melee, so take care to always keep your distance from enemy units.
+
+@14038
+Moves freely on water and marshes, but cannot show its true strength on land. Developing the Tower Ship strengthens its attack, defense and archery defense.
+
+@14039
+Lord {v01}, we took %u gold and %u food from the people.
+
+@14040
+Lord {v01}, we took %s %u from the people.
+

@@ -1,0 +1,60 @@
+@23000
+Lord {v01}, please decide the fate of {v02}.
+
+@23001
+{v01} was let go and became a wanderer.
+
+@23002
+Release {v01}. Is that all right?
+
+@23003
+Execute {v01}. Is that all right?
+
+@23004
+The ruler {v01} has died in the field.
+
+@23005
+{v01} was carrying items!
+
+@23006
+Lord {v01}, select the officer to leave in {v14}.
+
+@23007
+We gave {v01}'s army, which helped us, Gold %lu and Food %lu.
+
+@23008
+As thanks for our help, Lord {v01} gave us Gold %lu and Food %lu.
+
+@23009
+We paid {v01}'s army the promised reward for their help.
+
+@23010
+We could not pay {v01}'s army the reward we promised for their help, so we paid only %s %lu.
+
+@23011
+As promised, we received %s %lu from Lord {v01} as reward for our help.
+
+@23012
+As promised, we received "%s" from Lord {v01} as reward for our help.
+
+@23013
+Lord {v01} could not pay the promised reward and sent only %s %lu.
+
+@23014
+{v01} now serves {v02}.
+
+@23015
+{v01} was released.
+
+@23016
+{v01} was executed by {v02}.
+
+@23017
+{v01} lost their domain and set out as a wanderer.
+
+@23018
+Leave no one in {v14}.\nIs that all right?
+
+@23019
+{v01}'s fame fell for failing to pay the promised amount.
+

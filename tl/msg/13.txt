@@ -1,0 +1,402 @@
+@13000
+Failed to open the data file.\nOfficer registration is canceled.
+
+@13001
+Create a save disc.\nIs that OK?
+
+@13002
+Please insert a new disc in drive 1.
+
+@13003
+The disc is being formatted.
+
+@13004
+Failed to format the disc.
+
+@13005
+The save data is being created.
+
+@13006
+Start a new game
+
+@13007
+Load saved data
+
+@13008
+Register officers
+
+@13009
+Create a save disk
+
+@13010
+Duel mode
+
+@13011
+Register items
+
+@13012
+Convert save data
+
+@13013
+The registered data has changed.\nSave it?
+
+@13014
+Save the registered data?
+
+@13015
+New Entry
+
+@13016
+Change Entry
+
+@13017
+Delete Entry
+
+@13018
+Save Entry
+
+@13019
+Back to Menu
+
+@13020
+184 Jan.   The Yellow Turbans
+
+@13021
+189 Dec.   Luoyang in Flames
+
+@13022
+196 Sep.   The Rise of Cao Cao
+
+@13023
+201 Oct.   Storm over Hebei
+
+@13024
+208 Nov.   The Dragon Rises
+
+@13025
+219 Jul.   Three Kingdoms
+
+@13026
+234 Sep.   A Star Falls
+
+@13027
+184 May    The Wandering Sage
+
+@13028
+187 Aug.   Turbans & Southern Han
+
+@13029
+200 Jan.   The Battle of Guandu
+
+@13030
+213 May    Liu Bei Enters Shu
+
+@13031
+Please insert the %s disc\nin drive %s.
+
+@13032
+%3u/%2u Scenario %s %8s
+
+@13033
+Is it OK to save?
+
+@13034
+Now the game begins.
+
+@13035
+Please insert the save disc\nin drive 1.
+
+@13036
+Load this data?
+
+@13037
+Please insert a new disc in drive 1.
+
+@13038
+Create a save disc.\nIs that OK?
+
+@13039
+The disc is being formatted.
+
+@13040
+The save data is being created.
+
+@13041
+The save disc has been created.
+
+@13042
+The data has not been saved.
+
+@13043
+There is no disc inserted.
+
+@13044
+This is the wrong disc.
+
+@13045
+Please enter a name.
+
+@13046
+Please enter the reading of the name.
+
+@13047
+What will you do?
+
+@13048
+Officer data has been entered or changed.\nSave it?
+
+@13049
+Please enter the age.
+
+@13050
+Please select a face.
+
+@13051
+No new officers have been registered.
+
+@13052
+No more entries can be registered.
+
+@13053
+Set the parents of %s?
+
+@13054
+Set the children of %s?
+
+@13055
+Please select a parent.
+
+@13056
+Please select children (up to 5).
+
+@13057
+Please select the officer to change.
+
+@13058
+What will you change?
+
+@13059
+All family ties of %s will be removed.\nIs that OK?
+
+@13060
+Is everything OK?
+
+@13061
+Which data will you delete?
+
+@13062
+The save data is being created.
+
+@13063
+There are bonus points left.\nIs that OK?
+
+@13064
+As expected. Then allow me to guide you through the world of the Three Kingdoms.
+
+@13064.1
+Wonderful, wonderful! With you, it seems the suffering people can be saved.
+
+@13065
+Liar! That's not the person!
+
+@13065.1
+Oh, you're so mean!
+
+@13066
+Item data has been entered or changed.\nSave it?
+
+@13067
+Is it OK to save?
+
+@13068
+No more items can be created.
+
+@13069
+No new items have been registered.
+
+@13070
+Please select the item to change.
+
+@13071
+Please select the item to delete.
+
+@13072
+Is it OK to delete?
+
+@13073
+%s is %s.\nChange the type?
+
+@13074
+Continue creating new entries?
+
+@13075
+Continue changing entries?
+
+@13076
+Saved.
+
+@13077
+Please decide on a name.
+
+@13078
+Failed to open the data file.\nItem registration is canceled.
+
+@13079
+Which picture will you use?
+
+@13080
+You can select up to 6.
+
+@13081
+Health recovers in 1 month
+
+@13082
+Retreat success rate 100 percent
+
+@13083
+Fame +100, Cha 100
+
+@13084
+Deleting the selected data will also erase its duel data.\nIs that OK?
+
+@13085
+The data will be converted so that save data of "Romance of the Three Kingdoms V" can be used.\nIs that OK?
+
+@13086
+The save data has been converted.
+
+@13087
+There is no save data of "Romance of the Three Kingdoms V".\nThe process is aborted.
+
+@13088
+Failed to convert the save data.
+
+@13089
+Not enough disk space.\nConverting the save data needs about 440 KB of free space.
+
+@13090
+Save data for the Power Up Kit already exists.\nThe process is aborted.
+
+@13091
+Select the officers to enter.
+
+@13092
+Is it OK to cancel?
+
+@13093
+W
+
+@13094
+L
+
+@13095
+D
+
+@13096
+Practice Match
+
+@13097
+Elimination
+
+@13098
+Team Tournament
+
+@13099
+Solo Tournament
+
+@13100
+Champion
+
+@13101
+New Record
+
+@13102
+Would you like to watch the match?
+
+@13103
+Top Ten Records
+
+@13104
+All past records will be erased.\nIs that OK?
+
+@13105
+Failed to open\nthe data file.
+
+@13106
+Please select the item to give.
+
+@13107
+Who will receive %s?
+
+@13108
+Gave %s to %s.
+
+@13109
+Please select the face to swap.
+
+@13110
+Officer Editor
+
+@13111
+The loyalty of %s cannot be changed.
+
+@13112
+A free officer's %s cannot be changed.
+
+@13113
+There are no soldiers.
+
+@13114
+Please enter %s.
+
+@13115
+Up to 6 skills per officer.
+
+@13116
+Keep at least 1 formation.
+
+@13117
+City Editor
+
+@13118
+There are no reserve troops.
+
+@13119
+Ruler Editor
+
+@13120
+There is no one to choose.
+
+@13121
+Who will you ally with?
+
+@13122
+Please enter the alliance period.
+
+@13123
+Whose alliance will you break?
+
+@13124
+The alliance will be broken.\nIs that OK?
+
+@13125
+Whose hostility will you change?
+
+@13126
+Please enter the hostility.
+
+@13127
+Please enter %s.
+
+@13128
+Up to 3 new rulers.
+
+@13129
+No new officers have been registered.
+
+@13130
+Take subordinates along?
+
+@13131
+Which city will be the base?
+

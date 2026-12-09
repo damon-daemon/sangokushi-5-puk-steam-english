@@ -1,0 +1,761 @@
+# San5WPK.exe strings: VA<TAB>English (tools/exestr.py; "-" = keep the original)
+4ab6a8	----
+4ab6b4	Duel draw
+4ab6c0	Duel loss
+4ab6cc	Duel win
+4ab6d8	Castles
+4ab6e0	Captured
+4ab6e8	Captures
+4ab6f0	Losses
+4ab6f8	Wins
+4ab700	Sorties
+4ab708	Can fight
+4ab71c	Promo
+4ab724	Task
+4ab734	Skills
+4ab740	Formation
+4ab74c	Mor
+4ab754	Drill
+4ab75c	Troop
+4ab764	Valor
+4ab76c	Exp
+4ab774	Age
+4ab77c	Loyal
+4ab784	Cha
+4ab78c	Pol
+4ab794	Int
+4ab79c	War
+4ab7a4	Act
+4ab7ac	Spirit
+4ab7b4	Rank
+4ab7bc	Place
+4ab7c4	Ruler
+4ab7cc	Officer
+4ab8c4	--
+4ab8d8	None
+4ab8e0	, 
+4ab8e4	--
+4ab8f8	%*u
+4ab900	%*u  days
+4ab908	No
+4ab910	Can
+4ab924	 Ready
+4ab928	 Done
+4ab930	Spare:%8ld  Drl:%3d Mor:%3d
+4ab9a0	Plains
+4ab9a8	Hills
+4ab9b0	Water
+4ab9b8	 
+4ab9bc	Choose a formation.
+4abb28	Envoy+
+4abb30	Envoy
+4abb38	Ruler
+4abb40	Spy
+4abb48	Elder
+4abb50	People C
+4abb58	People B
+4abb60	People A
+4abb68	Official
+4abb70	Officer
+4abb78	Council
+4abb80	Patrol
+4abb88	Dipl
+4abb90	Rumor
+4abb98	Feast
+4abba0	Plunder
+4abba8	Conscript
+4abbb0	Enlist
+4abbb8	Sabotage
+4abbc0	Incite
+4abbc8	Rival Tigers
+4abbd0	Turncoat
+4abbd8	Plant
+4abbe0	Recruit
+4abbe8	Search
+4abc20	%s and %s seem to have formed an alliance.
+4abc6c	Confirm
+4abc74	No
+4abc78	Yes
+4abce0	Which ruler will you play?
+4abcfc	Good work.
+4abd0c	Quit.\nIs that OK?
+4abd28	Play any ruler
+4abd40	Keep watching demo
+4abd54	Quit game
+4abdb0	Alliance
+4abdb8	Hostile
+4abdc0	Fame
+4abdc8	Food
+4abdcc	Gold
+4abdd0	Defense
+4abdd8	Trade
+4abde0	Flood
+4abde8	Farm
+4abdf0	Spare Mor
+4abdfc	Spare Drl
+4abe08	Spare
+4abe10	Supp
+4abe1c	Pop
+4abe24	Saint
+4abe2c	Good
+4abe34	Evil
+4abe3c	Vile
+4abe44	Edit
+4abe4c	Life
+4abe54	Affin
+4abe5c	Moral
+4abe64	Exp
+4abe6c	Brave
+4abe74	Calm
+4abe7c	Ambit
+4abe84	Duty
+4abe8c	Restore
+4abe94	Draw
+4abe9c	x8
+4abea4	x4
+4abee4	Normal
+4abeec	No
+4abef0	OK
+4abf14	Free officer
+4abf20	%s can't be changed.
+4abf34	Training
+4abf3c	Hidden
+4abfb4	Gov %-8s
+4abfc0	Ruler %-8s
+4abfcc	(Unit: 100 men)
+4abfdc	Enter the\n%s.
+4ac020	\n(x100 men)
+4ac030	End alliance
+4ac03c	Alliance
+4ac048	End alliance
+4ac054	Alliance
+4ac060	Enmity
+4ac098	Return
+4ac0a0	Swap
+4ac0d8	Foe Ally
+4ac0f0	Adv %-8s
+4ac0fc	Which ruler?
+4ac110	Which city?
+4ac124	Which officer?
+4ac138	Officer Data
+4ac144	City Data
+4ac150	Ruler Data
+4ac15c	Advisor
+4ac168	Kin\nAffinity\nNature\nCharacter\nSkills\nItems\nEnmity\nTourney
+4ac1b0	Fiction mode
+4ac1bc	Battle\nMusic\nSound FX\nMsg speed
+4ac1d8	Mode\nLevel\nNew officers\n
+4ac1f0	History
+4ac1f8	Fiction
+4ac230	Set
+4ac238	Easy
+4ac240	Normal
+4ac248	Hard
+4ac250	Appears
+4ac25c	Absent
+4ac268	Watch
+4ac270	Skip
+4ac278	ON
+4ac280	OFF
+4ac288	-
+4ac298	Valor need
+4ac2a4	Max troops
+4ac304	%s's turn
+4ac310	%s turn
+4ac31c	I'll scatter you\nin one blow!
+4ac344	Beat me? Not in\na thousand years! Pah!
+4ac368	Hahaha!\nDon't make me laugh.
+4ac38c	Attackers'
+4ac394	Defenders'
+4ac39c	SE
+4ac3a4	E
+4ac3a8	NE
+4ac3b0	N
+4ac3b4	NW
+4ac3bc	W
+4ac3c0	SW
+4ac3c8	S
+4ac3cc	Calm
+4ac3d4	Storm
+4ac3dc	Rn
+4ac3e0	Cld
+4ac3e4	Clear
+4ac3ec	%s morale rose.
+4ac414	Facing
+4ac420	Mob%3u   Rng%2u
+4ac434	Bow A/D %-2u/%2u\n
+4ac448	Atk/Def %-2u/%2u\n
+4ac45c	%-8s  %4s\n
+4ac468	Trp%6u  Stm%4u\n
+4ac478	%s\x7f War%3u\n
+4ac554	Success
+4ac560	Failed
+4ac570	this!
+4ac57c	Take 
+4ac588	Down
+4ac590	Up
+4ac598	Politics
+4ac5a0	Meteor
+4ac5a8	Thunder
+4ac5b0	Firewall
+4ac5b8	Serpent
+4ac5c0	All auto
+4ac5cc	Unit auto
+4ac5d8	Cancel all auto
+4ac5e8	Cancel unit auto
+4ac5f8	Retreat unit
+4ac608	Retreat all
+4ac614	Retreat reserve
+4ac624	End the cancel of auto.\nIs that OK?
+4ac64c	-
+4ac65c	-
+4ac668	-
+4ac67c	-
+4ac690	-
+4ac6a8	-
+4ac6b0	-
+4ac6bc	-
+4ac6c8	-
+4ac6d4	-
+4ac6dc	-
+4ac6e4	-
+4ac718	Units
+4ac724	Formation
+4ac730	Auto
+4ac738	Flee
+4ac740	End orders
+4ac74c	You took %s's\nfood!
+4ac768	%s took your\nfood!
+4ac784	%s off. %s
+4ac790	Adv %s
+4ac7a0	Win %
+4ac7a8	Streak
+4ac7b4	Team wins
+4ac7c0	Solo wins
+4ac7cc	Chief
+4ac7d4	Vice
+4ac7dc	Mid
+4ac7e4	2nd
+4ac7ec	Lead
+4ac7f4	Finals
+4ac7fc	Semis
+4ac804	Round 2
+4ac80c	Round 1
+4ac814	No.%u
+4ac81c	VS
+4ac824	%u wins
+4ac830	Team %s
+4ac868	's
+4ac89c	Solo
+4ac8a4	Team
+4ac8dc	%2u. %8s %8s
+4ac8ec	ppl
+4ac8f0	L
+4ac8f4	W
+4ac8f8	x
+4ac8fc	%3u.
+4ac904	---.
+4ac90c	%5u streak
+4ac918	Losses %5u
+4ac924	Wins %5u
+4ac930	Titles %5u
+4ac940	Survival
+4ac94c	Team Tourney
+4ac958	Solo Tourney
+4ac964	 stats
+4ac96c	Whose record?
+4ac984	Top ten records
+4ac9a0	Auto
+4ac9a8	Swap
+4ac9b0	Select
+4ac9b8	Team 8
+4ac9c0	Team 7
+4ac9c8	Team 6
+4ac9d0	Team 5
+4ac9d8	Team 4
+4ac9e0	Team 3
+4ac9e8	Team 2
+4ac9f0	Team 1
+4aca28	Stop
+4aca30	Start
+4aca38	Give item
+4aca44	Clear records
+4aca50	Records
+4aca5c	Tournament
+4aca68	Practice
+4aca74	Owner
+4aca7c	Type
+4aca84	Item
+4aca90	D
+4aca94	C
+4aca98	B
+4aca9c	A
+4acaa0	S
+4acaa4	Seal
+4acaac	Med
+4acab4	Steed
+4acabc	Arms
+4acac4	Books
+4acb24	 HQ
+4acb80	All China is at peace.
+4acb9c	Summon officers
+4acbb0	Leave be
+4acbbc	Kill
+4acbc4	Citywide search
+4acbd4	Up
+4acbdc	Down
+4acbe4	Emp
+4acbec	The %s clan vanished\nfrom history.
+4acc10	Renowned %s,\nhere you fall...
+4acc38	Persuade
+4acc44	Suppress
+4acc50	Give gold
+4acc64	City
+4acc6c	Near
+4acc74	Food
+4acd14	Ride
+4acd1c	Reply
+4acd24	Slide
+4acd2c	Foil
+4acd34	Water
+4acd3c	Shift
+4acd44	Calm
+4acd4c	March
+4acd54	Snipe
+4acd5c	Mighty
+4acd64	Vines
+4acd6c	Rush
+4acd74	Spray
+4acd7c	Fury
+4acd84	Flame
+4acd8c	Flood
+4acd94	Cheer
+4acd9c	Hex
+4acda4	Spell
+4acdac	Lurk
+4acdb4	Divine
+4acdbc	Rocks
+4acdc4	Douse
+4acdcc	Skies
+4acdd4	Rain
+4acddc	Heal
+4acde4	Rouse
+4acdec	Mystic
+4acdf4	Order
+4acdfc	Feud
+4ace04	Panic
+4ace0c	Fire
+4ace14	Catapult
+4ace1c	Tower Ship
+4ace24	Heavy Cav
+4ace30	Repeater
+4ace38	Sleeved Armor
+4ace40	Chariot
+4ace48	Folk
+4ace50	Diao
+4ace58	Xian
+4ace60	Win
+4ace64	Aut
+4ace68	Sum
+4ace6c	Spr
+4ace70	Lu R.
+4ace78	Liao/Ru R.
+4ace84	Xiang R.
+4ace90	Huai R.
+4ace98	L Yangzi
+4acea0	M Yangzi
+4acea8	U Yangzi
+4aceb0	L Yellow
+4aceb8	M Yellow
+4acec0	U Yellow
+4acec8	Spec
+4aced0	Plot
+4aced8	Dom
+4acee0	Pers
+4acee8	Mil
+4acef0	Gov
+4acef8	Dead
+4acf00	Wait
+4acf08	Unk
+4acf10	Free
+4acf18	Training
+4acf20	Officer
+4acf28	Adv
+4acf30	OK
+4acf3c	9
+4acf40	8
+4acf44	7
+4acf48	6
+4acf4c	5
+4acf50	4
+4acf54	3
+4acf58	2
+4acf5c	1
+4acf60	0
+4acf70	%s used %s
+4acf80	%s took the castle.
+4acf98	Items
+4acfa4	Food %u
+4acfac	G %u
+4acfb4	%s\n%u mo.\n%s\n%s
+4acfe4	%-9s Gold%5u Term%2u mo.
+4acffc	Agree
+4ad004	No
+4ad00c	Advice
+4ad014	Terms: Alliance %2u mo.\nCond: %s
+4ad030	Terms: Joint attack\nCond: %s\nTarget: %s
+4ad054	Terms: Gift\nGift: %s
+4ad06c	Terms: Threat
+4ad078	Terms: Aid
+4ad084	Terms: Joint dev.\nCost: %u\nWeapon: %s
+4ad0a4	%s\n%u
+4ad0c0	Officer biographies
+4ad0d0	Hist
+4ad0d8	Rare
+4ad0e0	Map
+4ad0e8	Seal
+4ad0f0	Tact
+4ad0f8	War +%u
+4ad104	Pol +%u
+4ad110	Int +%u
+4ad11c	Health back in 1 mo.
+4ad130	Rush/March->%s
+4ad140	Yunnan/Jian.
+4ad14c	Chengdu/Zitong/Yongan/Jiangzhou
+4ad164	Rulers only\nCha 100 Fame +100
+4ad184	Retreat always works
+4ad198	Cha 100 Fame +100
+4ad20c	??
+4ad214	Spirit %3u
+4ad220	Task %s
+4ad228	Loyal %3u
+4ad234	Rank %4s
+4ad240	Stam %3u
+4ad24c	Task --
+4ad258	Loyal ---
+4ad264	Rank none
+4ad270	Act %s
+4ad27c	%8s
+4ad284	Troops %5u
+4ad290	Wounded -----
+4ad2a0	Wounded %5u
+4ad2ac	Mor%7u
+4ad2b4	Drl%7u
+4ad2bc	Cha %3u
+4ad2c8	Pol %3u
+4ad2d4	Int %3u
+4ad2e0	War %3u
+4ad2ec	Age %3u
+4ad2f8	Age --
+4ad304	At %s
+4ad314	No
+4ad334	Gold
+4ad33c	Troops
+4ad344	Serving
+4ad34c	Free
+4ad354	Def
+4ad38c	Target dead; no goal.
+4ad3b0	\nWas it...
+4ad3bc	\nOr was it?
+4ad3cc	%s, goal this year?
+4ad420	Weapons:
+4ad42c	In %2u mo.
+4ad438	In -- mo.
+4ad444	Y
+4ad448	-- mo.
+4ad450	%2u mo.
+4ad458	Officers
+4ad460	Cities
+4ad468	Adjacent
+4ad474	Joint
+4ad47c	Research
+4ad484	Attack City
+4ad490	Weapon
+4ad498	Term
+4ad4a0	Done
+4ad4d8	Clr
+4ad50c	Recruit
+4ad514	Release
+4ad51c	Behead
+4ad524	The computer will run %s.
+4ad544	The computer will run all rulers.
+4ad568	Leave alone
+4ad578	Watch events
+4ad58c	Start over
+4ad5d0	Is that OK?
+4ad5ec	You will lose troops.\nIs that OK?
+4ad614	Advisor
+4ad61c	General
+4ad624	Gov
+4ad62c	Dismiss
+4ad644	Officers
+4ad650	Grant
+4ad658	Seize
+4ad660	Food?\n(%u lasts 30 days)
+4ad684	%u  men
+4ad68c	%s%s0K
+4ad694	%s0K
+4ad69c	%sK
+4ad6a4	1K
+4ad6b0	Set fire to %s?
+4ad6c4	Take the people along?
+4ad6ec	Trade amount?
+4ad6fc	Sell
+4ad704	Buy
+4ad70c	Stop it
+4ad718	Join
+4ad724	Watch
+4ad730	Give gold (%lu)
+4ad740	Give food (%lu)
+4ad750	Control floods
+4ad75c	Cheer
+4ad764	Talk
+4ad770	Subdue
+4ad77c	Do nothing
+4ad788	Hand over 1000
+4ad798	Give gold
+4ad7a4	Give food
+4ad7b0	Accept
+4ad820	No %s officer\nhas been appointed.
+4ad840	%s officers
+4ad9bc	There are no win terms!
+4ad9d4	E
+4ad9d8	%3u
+4ad9e0	%3u
+4ad9e8	%2uy
+4ad9f0	%3u  %2u.
+4ada08	Time left: %2uy %2umo (%3uy %2umo)
+4ada2c	Elapsed: %2uy %2umo
+4ada50	Overall rating
+4ada68	Done  Rank
+4ada78	Done  Grade
+4ada84	%-10s Win terms
+4ada94	Red: your officers
+4adab4	%-10s Target officers
+4adac8	Red: your cities
+4adadc	%-10s Target cities
+4adaf0	Red: your items
+4adb14	Items needed %5u/%-3u
+4adb2c	%-10s Formations
+4adb3c	%-10s Valor now %6u
+4adb50	%2u.%10s%8u
+4adb60	Duels %8uW %4uL %4uD
+4adb7c	Losses %4u %4u.  Castles  %4u %4u.\n
+4adb9c	Wins   %4u %4u.  Captured %4u %4u.\n
+4adbbc	Sorties%4u %4u.  Captures %4u %4u.\n
+4adbdc	%8s    Record
+4adbec	Status
+4adbf4	Items
+4adbfc	Formations
+4adc10	Can't open the movie file.
+4adc2c	F
+4adc60	Please have Sangokushi\nGishi Retsuden PK ready.
+4adc88	Vacant
+4adc90	Max
+4adc98	No effect
+4adcb0	%s domestic results\nFarm    -> %3u %s\nFlood   -> %3u %s\nTrade   -> %3u %s\nDefense -> %3u %s
+4add00	History event error no.%d
+4add1c	Anti-Dong Zhuo\nAlliance backers\n
+4add30	%s unified China\nin year %d.
+4add60	Hard disk
+4add70	Save disk
+4add80	Save
+4add88	Game
+4add90	"\n
+4add94	"
+4ade14	Saved.
+4ade24	No save data.
+4ade98	Converting save data   0%%
+4adec8	Order
+4aded0	Sel
+4aded4	Dn
+4aded8	Up
+4adedc	Brf
+4adee0	Full
+4adee4	Out
+4adee8	In
+4adeec	Sound mode
+4adefc	(New)
+4adf08	Rulers chosen:
+4adf18	Food %7lu  Troops %7lu
+4adf2c	Gold %7lu  Cities %3u  Off %3u
+4adf48	Fame %3u
+4adf54	Food ???????  Troops ???????
+4adf6c	Gold ???????  Cities %3u  Off %3u
+4adf8c	Fame ???
+4adf98	Int %3u   Cha %3u
+4adfac	War %3u   Pol %3u
+4adffc	                     Jade Banquet
+4ae018	                    Ominous Clouds
+4ae034	                      Wolf General
+4ae050	                      Flash of Fire
+4ae06c	                          Council
+4ae088	                          Defeat
+4ae0a4	                          Victory
+4ae0c0	                       Setting Sun
+4ae0dc	                  Sorcerer General
+4ae0f8	                     Dragon Battle
+4ae114	                Peach Blossom Land
+4ae130	                 Sea Dragon Comes
+4ae14c	                    Phoenix Orchid
+4ae168	                 Summer in the Hills
+4ae184	                      Silver Dance
+4ae1a0	              Flower Dragon March
+4ae1bc	             Thunder Dragon Strikes
+4ae1d8	                      Winter Stars
+4ae1f4	                   Fragrant Spring
+4ae210	                    Dragon of Light
+4ae520	Not enough memory to change the screen size. Close some Windows applications and try again.
+4ae598	Window size 640 x 480
+4ae5b8	Window size 800 x 600
+4ae5d8	Not enough memory. Close some Windows applications and try again.
+4ae65c	-
+4ae664	-
+4ae66c	Sym
+4ae674	-
+4ae67c	-
+4ae680	-
+4ae684	-
+4ae688	-
+4ae68c	-
+4ae690	-
+4ae694	-
+4ae69c	-
+4ae6a4	-
+4ae6a8	-
+4ae6ac	-
+4ae6b0	-
+4ae6b4	-
+4ae6b8	-
+4ae6bc	-
+4ae6c0	-
+4ae6c4	-
+4ae6c8	-
+4ae6cc	-
+4ae6d0	-
+4ae6d4	-
+4ae6d8	-
+4ae6dc	-
+4ae6e0	-
+4ae6e4	-
+4ae6e8	-
+4ae6ec	-
+4ae6f0	-
+4ae6f4	-
+4ae6f8	-
+4ae6fc	-
+4ae700	-
+4ae704	-
+4ae708	-
+4ae70c	-
+4ae710	-
+4ae714	-
+4ae718	-
+4ae71c	-
+4ae720	-
+4ae724	-
+4ae728	-
+4ae72c	-
+4ae730	-
+4ae734	-
+4ae738	-
+4ae748	Cha
+4ae750	Int
+4ae758	War
+4ae764	Choose a sex.
+4ae7a8	All-round
+4ae7b4	Brains
+4ae7c0	Brawn
+4ae7cc	Nothing entered.
+4ae7e0	M
+4ae7e4	F
+4ae7f0	No officer can become\n%s.
+4ae80c	Child
+4ae810	Parent
+4ae814	Cut ties with the parent.\nIs that OK?
+4ae838	Accept this as parent?
+4ae854	Change parent
+4ae864	Cut ties
+4ae874	Cut ties.\nIs that\nOK?
+4ae894	Cut ties with whom?
+4ae8ac	Cut ties with %s?
+4ae8c4	Accept?
+4ae8d4	Cut blood ties?
+4ae8e8	Change the child?
+4ae904	No other officer can be a child.\nCut ties with the child?
+4ae938	Change child
+4ae948	Cut ties
+4ae958	Entry
+4aea28	yrs
+4aea38	New officer entry
+4aea48	Sex
+4aea50	Edit Stats
+4aea64	Face
+4aea68	Delete officer
+4aea74	Edit
+4aea80	Register
+4aeacc	Rank
+4aeae0	Special
+4aeaec	Action
+4aeaf4	New
+4aeb30	Entry
+4aeba8	Skills
+4aebb4	Effect
+4aebbc	Delete item
+4aebc8	Famine
+4aebd0	Harvest
+4aebd8	Typhoon
+4aebe0	Flood
+4aebf0	Plague
+4aebf8	Enemies near
+4aec04	Merchant
+4aec0c	Supp
+4aec14	Governor
+4aec1c	%*u cities
+4aec7c	Rest?
+4aed1c	A display of 640x480 or more is needed.
+4b0fe0	-
+4b1038	-
+4b1148	-
+4bd0bc	Spare:            Drl:      Mor:   
+4bde60	Ruler
+4bde6c	Target City
+4bde78	Attack City
+4bde84	Dest
+4bde8c	Officer
+4bde98	Executor
+4bdea4	Mover
+4bdeb0	Sortie
+4bdebc	Envoy
+4bdec8	Gold
+4bded4	Food
+4bdee0	Items
+4bdf04	Amount
+4bdf10	Gift
+4bdf1c	Alliance
+4bdf28	Terms
+4bdf34	Joint Ruler
+4bdf40	Weapon
+4be670	-
+4be714	%s learned %s!
+4be740	%s declined\nthe duel.
+4be76c	%s accepted on his\nown, unordered.
+4bf0a4	Can't do that.
+4bf0c8	Panic is over!
+4bf0dc	Healed %s's unit.
+4bf0fc	Set fire in which direction?\n(Stamina needed: 50)
+4bf138	Start a fire.\nIs that OK? (Stamina: 30)
+4bf168	Call down lightning.\nIs that OK? (Stamina: 80)
+4bf198	Start a fire.\nIs that OK? (Stamina: 80)
+4bf1c8	Cancel?
+4bf1d8	Burn it all!
+4bf1e8	I'll end it quickly.
+4bf1fc	Face Heaven's judgment!
+4bf2d0	Cancel the full retreat.\nIs that OK?
+4bf310	Can't change!
+4bf324	Cancel the formation\nchange. Is that OK?
+4bf510	Out of move range.
+4bf53c	Is that OK?
+4c0e00	-
+4c4374	Choose the face in row %s, column %u.
+4c57b0	-
