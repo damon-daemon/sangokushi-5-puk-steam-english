@@ -13,9 +13,9 @@ Never run while the game is running. Steam's "Verify integrity of game files" re
 import hashlib, os, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import paths  # noqa: E402
+import launcher, paths  # noqa: E402
 
-ADDED = (paths.DLL_NAME, paths.PAK_NAME, 'TEXTLOG.TXT')
+ADDED = (paths.DLL_NAME, paths.PAK_NAME, 'TEXTLOG.TXT', 'San5WPK_LauncherLOC.dll')   # the last: written by the DLL
 
 
 def sha1(p):
@@ -34,6 +34,10 @@ def install(steam):
         shutil.copyfile(pak, os.path.join(steam, paths.PAK_NAME))
         print('installed', paths.PAK_NAME)
     shutil.rmtree(os.path.join(steam, 'english'), ignore_errors=True)
+    exe = open(paths.orig('San5WPK_Launcher.exe'), 'rb').read()      # the launcher's English resource DLL: the same
+    with open(os.path.join(steam, 'San5WPK_LauncherLOC.dll'), 'wb') as f:   # bytes our DLL writes at game start
+        f.write(launcher.build(exe, launcher.load_tl(os.path.join(paths.TL, 'launcher.tsv'))))
+    print('installed San5WPK_LauncherLOC.dll')
 
 
 def restore(steam):

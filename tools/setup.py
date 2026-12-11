@@ -26,7 +26,7 @@ def sha1(path):
 
 def wanted(name):
     n = name.lower()
-    return (n.endswith('.s5') and n not in ('savedata.s5', 'swapfile.s5')) or n == 'san5wpk.exe'
+    return (n.endswith('.s5') and n not in ('savedata.s5', 'swapfile.s5')) or n in ('san5wpk.exe', 'san5wpk_launcher.exe')
 
 
 def write_manifest(steam):

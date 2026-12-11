@@ -146,16 +146,25 @@ static int prepare(const u8 *e, const u8 *pak, u32 paksz)
     u32 off = rd32(e + 32), len = rd32(e + 36), sz;
     u8 *old, *cur, *out;
     int ok = 0;
+    const char *src = name;
     for (int i = 0; i < 15; i++) name[i] = (char)e[i];
     name[15] = 0;
     path(cp, DIRNAME, name, "");
+    if (name[0] == '@') {                                /* "@LAUNCHER": a diff against San5WPK_Launcher.exe (Steam's
+                                                            launcher window, a separate MFC program) that gives
+                                                            San5WPK_LauncherLOC.dll, the language resource DLL MFC
+                                                            loads by itself at the launcher's next start
+                                                            (tools/launcher.py) */
+        src = "San5WPK_Launcher.exe";
+        path(cp, "", "San5WPK_LauncherLOC.dll", "");
+    }
     if ((cur = load(cp, &sz))) {                         /* already built */
         ok = sz == nsz && crc32(cur, sz) == ncrc;
         VirtualFree(cur, 0, 0x8000);
         if (ok) return 1;
     }
     if (off > paksz || len > paksz - off) { hook_note("data: bad pack entry", off, len); return 0; }
-    if (!(old = load(path(op, "", name, ""), &sz))) { hook_note("data: original missing", 0, 0); return 0; }
+    if (!(old = load(path(op, "", src, ""), &sz))) { hook_note("data: original missing", 0, 0); return 0; }
     if (sz != osz || crc32(old, sz) != ocrc) {
         hook_note("data: original differs (size, crc)", sz, crc32(old, sz));
         VirtualFree(old, 0, 0x8000);

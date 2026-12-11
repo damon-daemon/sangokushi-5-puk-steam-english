@@ -11,7 +11,7 @@ usage: .venv/bin/python tools/build.py      then tools/install.py to test in the
 import os, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import fontgen, names, paths, patchgen, s5btn, s5fmap, s5graph, s5henv, s5ikki, s5map, s5mapanm, s5win, s5msg, s5pak, tl  # noqa: E402
+import fontgen, launcher, names, paths, patchgen, s5btn, s5fmap, s5graph, s5henv, s5ikki, s5map, s5mapanm, s5win, s5msg, s5pak, tl  # noqa: E402
 
 
 def main():
@@ -48,6 +48,8 @@ def pack():
         new = open(os.path.join(data, f), 'rb').read()
         if new != open(paths.orig(f), 'rb').read():
             files.append((f, new))
+    exe = open(paths.orig(s5pak.source(s5pak.LAUNCHER)), 'rb').read()     # Steam's launcher: English resource DLL
+    files.append((s5pak.LAUNCHER, launcher.build(exe, launcher.load_tl(os.path.join(paths.TL, 'launcher.tsv')))))
     print('%s: %d changed data files' % (paths.PAK_NAME, len(files)))
     s5pak.make(os.path.join(paths.BUILD, paths.PAK_NAME), files)
 
