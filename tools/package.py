@@ -24,13 +24,15 @@ INSTALL = r"""For the Steam release "Romance of the Three Kingdoms V with Power 
 4. Start the game from Steam as usual and click the first button
    (ゲーム開始, Start game) in the Koei launcher. On the first start the patch
    writes the translated data files into a new folder "english" inside the
-   game folder; the game's own files and San5WPK.exe are not changed.
+   game folder; the game's own files and San5WPK.exe are not changed. From
+   the second start on the launcher is English too.
 
 If the game still shows Japanese text, check the launch option (Proton), or
 the game files differ from the version the patch was made for: run Steam's
 "Verify integrity of game files" and copy the two files again.
 
-To uninstall: delete winmm.dll, SAN5EN.PAK and the "english" folder.
+To uninstall: delete winmm.dll, SAN5EN.PAK, San5WPK_LauncherLOC.dll and the
+"english" folder.
 
 Linux / Steam Deck (Proton): Proton ignores a winmm.dll in the game folder
 unless told otherwise. Steam > right-click the game > Properties > General >
@@ -76,7 +78,7 @@ def main():
         if not os.path.exists(p):
             sys.exit('missing %s (run tools/build.py first)' % p)
     for nm, osz, ocrc, nsz, ncrc, ops in s5pak.read(pak):          # pack made against these orig/ files
-        old = open(paths.orig(nm), 'rb').read()
+        old = open(paths.orig(s5pak.source(nm)), 'rb').read()
         if len(old) != osz or s5pak.crc(old) != ocrc:
             sys.exit('SAN5EN.PAK entry %s does not match orig/ (rebuild)' % nm)
     rp = os.path.join(paths.ROOT, 'README.md')

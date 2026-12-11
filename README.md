@@ -42,13 +42,15 @@ contain the game or any of its data — you need the game on Steam.
   labels, seasons, the battle bar, the formation chart, the duel label, the info map title
 - English text in a proportional pixel font, word-wrapped; message windows and speech balloons
   resize to fit the English, and buttons and list headers are centered by the English width
+- Steam's launcher window (the window before the game: buttons, title, messages)
 - **The opening movie is turned off** (it cannot be skipped in the original); the ending movie
   is unchanged
 
 ## Known issues
 
-- The Koei launcher (the window before the game, with the ゲーム開始 "Start game" button) stays
-  Japanese: it is a separate program the patch does not touch.
+- The Koei launcher (the window before the game) turns English from the second start on: the
+  patch writes the launcher's English resources the first time the game itself runs. On the very
+  first start the top button (ゲーム開始) starts the game.
 - The small 640x400 fallback map (used only when the game window is too low at start) is still
   Japanese. Choose 640x480 or 800x600 in the window-size question.
 - Some labels are squeezed to fit narrow boxes, and many are abbreviated.
@@ -66,7 +68,9 @@ The patch is two files that go into the game folder:
   protection is left alone.
 - `SAN5EN.PAK` — the changes to the game's data files (messages, graphics) as differences against the
   Steam files. On the first start the DLL checks the original files and writes the English
-  copies into a folder `english\`; the game's own files stay untouched.
+  copies into a folder `english\`; the game's own files stay untouched. It also writes
+  `San5WPK_LauncherLOC.dll`, a resource file with the launcher's English buttons and texts that
+  the launcher (a separate program) picks up by itself at its next start.
 
 ## Installing (players)
 
@@ -74,10 +78,11 @@ The patch is two files that go into the game folder:
    (the one with `San5WPK.exe`).
 2. Copy `winmm.dll` and `SAN5EN.PAK` into the game folder.
 3. **Linux / Steam Deck (Proton) only:** set the launch option, see below.
-4. Start the game from Steam as usual and click ゲーム開始 (Start game) in the Koei launcher.
+4. Start the game from Steam as usual and click the top button (ゲーム開始, Start Game) in the
+   Koei launcher. From the second start on the launcher is English too.
 
-To uninstall: delete `winmm.dll`, `SAN5EN.PAK` and the `english` folder (or use Steam's "Verify
-integrity of game files" and then delete those three).
+To uninstall: delete `winmm.dll`, `SAN5EN.PAK`, `San5WPK_LauncherLOC.dll` and the `english`
+folder.
 
 ### Linux and Steam Deck (Proton)
 
@@ -142,6 +147,7 @@ python -m venv .venv
 | `tools/ps1tm.py` | Reuses the English of our PS1 translation for identical Japanese text |
 | `tools/pixfont.py`, `fontgen.py` | The English pixel font -> `build/font.h` |
 | `tools/s5btn.py`, `s5win.py`, `s5map.py`, `s5graph.py`, `s5henv.py`, `s5fmap.py`, `s5mapanm.py`, `s5ikki.py` | Graphics labels (buttons, panel, map, seasons, battle bar, title, formation chart, duel) |
+| `tools/launcher.py`, `tl/launcher.tsv` | Steam's launcher window: English resource DLL (buttons redrawn, texts) |
 | `tools/s5pak.py` | Data file differences -> `SAN5EN.PAK` |
 | `docs/screenshots/` | Screenshots for this page |
 | `hook/` | The DLL: winmm proxy and start-up (`main.c`), font, layout and movie patches (`text.c`), word wrap and window sizing (`wrap.c`), names (`names.c`), the battle-result sentence (`sentence.c`), EXE patches (`exepatch.c`), English data files (`datafiles.c`) |
