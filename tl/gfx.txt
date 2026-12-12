@@ -33,7 +33,7 @@ BTN:28	Loot
 BTN:29	Search
 BTN:30	Recruit
 BTN:31	Normal
-BTN:32	Volley
+BTN:32	Unison
 BTN:33	Charge
 BTN:34	Arrows
 BTN:35	Flame
