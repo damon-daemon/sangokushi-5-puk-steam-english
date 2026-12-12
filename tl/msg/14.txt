@@ -104,7 +104,7 @@ When attacked, soldiers are more likely to be wounded than killed. Developing th
 A formation balanced in attack and defense. When hit, soldiers are more likely than in other formations to be wounded rather than killed, reducing losses.
 
 @14030
-The only formation that can make a Joint Attack. Surrounding an enemy unit with allied units and attacking all at once is effective. Essential when attacking with many units.
+The only formation that can make a Unison attack. Surrounding an enemy unit with allied units and attacking all at once is effective. Essential when attacking with many units.
 
 @14031
 An attack-minded formation that cuts deep into the enemy lines to split them. It can Charge and deal heavy damage in one blow. However, it is weak against arrows.
